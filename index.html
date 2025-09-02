@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Certification Achievements Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .cert-card {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 6px solid #3498db;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .cert-card:hover {
+      transform: scale(1.02);
+    }
+
+    .cert-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    .cert-issuer {
+      font-size: 16px;
+      color: #555;
+    }
+
+    .cert-date {
+      font-size: 14px;
+      color: #888;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Certification Achievements</h1>
+    <p>Here are some of the certifications I’ve earned over time.</p>
+  </header>
+
+  <div class="container" id="certifications">
+    <!-- Certification cards will be inserted here -->
+  </div>
+
+  <footer>
+    &copy; 2025 Your Name. All Rights Reserved.
+  </footer>
+
+  <script>
+    const certifications = [
+      {
+        title: "Oracle Certified Java Programmer",
+        issuer: "Oracle",
+        date: "June 2024"
+      },
+      {
+        title: "Full Stack Web Developer",
+        issuer: "Coursera",
+        date: "March 2024"
+      },
+      {
+        title: "AWS Certified Developer – Associate",
+        issuer: "Amazon Web Services",
+        date: "January 2023"
+      },
+      {
+        title: "Google UX Design Certificate",
+        issuer: "Google",
+        date: "October 2022"
+      }
+    ];
+
+    const container = document.getElementById("certifications");
+
+    certifications.forEach(cert => {
+      const card = document.createElement("div");
+      card.className = "cert-card";
+      card.innerHTML = `
+        <div class="cert-title">${cert.title}</div>
+        <div class="cert-issuer">${cert.issuer}</div>
+        <div class="cert-date">Issued: ${cert.date}</div>
+      `;
+      container.appendChild(card);
+    });
+  </script>
+
+</body>
+</html>
